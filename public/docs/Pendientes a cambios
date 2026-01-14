@@ -1,0 +1,46 @@
+GENERALES:
+- implementar todas las interfaces y componentes en modo claro por default
+- garantiazr el diseño responsive adaptativo para todos los componentes en las interfaces
+
+INTERFACES:
+
+CONTRATOS:
+- Implementar funcionalidades para subir documentos de contratos (ej. proforma de contrato, suplementos a contratos, prefactura, dictamen, carta de licitacion, carta de Comité de contratacion, catalogos, entre otros)
+- Nota: un suplemento a contrato significa que es un subcontrato anclado a un contrato principal que está siendo modificado en algun aspecto (ej. extender la vigencia del contrato, asignar nuevo presupuesto, cambiar o agregar nuevo personal con permisos, etc; u otras modificaciones que se te ocurran)
+- Implementar formulario de Nuevo contrato
+- Implementar funcionalidad de Descargar contratos seleccionados
+- Reduce el tamaño de los filtros para que no ocupen tanto espacio en la interfaz
+- Los Tipos de contratos son de compra/venta o mantenimiento/reparación
+- Los contratos pueden firmarse por 3 instituciones distintas: UH (Universidad de La Habana), UPA-UH (Unidad presupuestada de aseguramiento), Funcación-UH 
+- Los contratos entre sus generales especifican el tiempo de vigencia, objeto de contrato, moneda de pago (CUP, CL, MLC), personas autorizadas a firmar y nombres/numeros de las cuentas banacarias por parte del arrendador/comprador que podrian usarse para realizar pagos
+- Los contratos se guardarán en Archivos siempre aunque no se renueven pero solo por 5 años
+
+REPORTES:
+- Implementar componentes para reportes estadisticos anuales, trimestrales, mensuales 
+- Implementar componentes para exportar
+
+FILES:
+- Implementar componentes para guardar los contratos automaticam (solo de 5 años antriores, luego se hace un backup y exportacion automatica, antes se notifica en push al usuario) y/o manualmente
+
+CONFIGURACIONES:
+- Implementar componentes 
+
+AYUDA:
+- Implementar componentes 
+
+COMPONENTES:
+
+TOPBAR:
+- implementar boton de cambio de modo de oscuro a claro para todas las interfaces
+- eliminar buscador, enlace.
+- modificar iconos para que sean uniformes, fondo transparente glass rugoso
+- eliminar botones Nuevo contrato y Exportar
+
+SIDEBAR:
+- Modificar a mas profesional y menos ancho, iconos uniformes, fondo transparente glass rugoso
+- debe estar estatico aunque las interfaces hagan scrolldown 
+- reducir iconos para que al contraer sidebar no se corten
+- cambiar icono de contraer a tres lineas
+
+OTRAS FUNCIONALIDADES:
+
